@@ -1,0 +1,6 @@
+--【争渡宝库】整理分享
+--免费获取更多入库清单和游戏资源：https://list.pantools.cn/u_Elx65wZv
+addappid(4537400,1,"1e3c92550b3db389678836db75b8943c9ef00ecbf314121fd4466e668fa07288")
+addtoken(4537400,"12371323340878651086")
+addappid(4537401,1,"3c25303df0c713ed43db95c03e903629d4ba8d418aaa0136d43e850578529f35")
+addappid(4537402,1,"ff4df316d1cb6ab5c0bd1321bca52fada9b9dd11fd8743b3a174d57eebaa5be5")
