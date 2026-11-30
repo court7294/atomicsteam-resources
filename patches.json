@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 6,
+  "revision": 7,
   "patches": [
     {
       "appId": 33230,
@@ -323,6 +323,13 @@
       "enabled": true,
       "name": "飙酷车神",
       "downloadUrl": "https://files.291018.xyz/%E8%A1%A5%E4%B8%81/2698940/5039e3ab03fd21eb13be8b77f39c35b85a40b3fad6b1705565d9bdf970208415.zip"
+    },
+    {
+      "appId": 2638890,
+      "targetRelativePath": ".",
+      "enabled": true,
+      "name": "鬼武者剑之道",
+      "downloadUrl": "https://files.291018.xyz/%E8%A1%A5%E4%B8%81/2638890/c5fa55d995bea9ed3e51a5c464d26b21375f210272b668406b27992ae871d5d6.zip"
     }
   ]
 }
