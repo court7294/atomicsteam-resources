@@ -198,6 +198,12 @@
       "fallback": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/044f4f761d17677d8e0dcf5691d6e9da74efd4205c032bbfba5392dbd27758ab/5455960.lua",
       "sha256": "044f4f761d17677d8e0dcf5691d6e9da74efd4205c032bbfba5392dbd27758ab",
       "bytes": 348
+    },
+    "lua/1941540.lua": {
+      "primary": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/efa657126f83d3e0a6817b85d28237a5983cf095304b19c9f30194344e4f4d14/1941540.lua",
+      "fallback": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/efa657126f83d3e0a6817b85d28237a5983cf095304b19c9f30194344e4f4d14/1941540.lua",
+      "sha256": "efa657126f83d3e0a6817b85d28237a5983cf095304b19c9f30194344e4f4d14",
+      "bytes": 321
     }
   }
 }
