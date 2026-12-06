@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "1.1.8",
-  "notes": "又修了0b问题，应该修好了；\n增加了D加密授权新游；\n提醒：网盘积分任务不用在线解压，直接下载下来就可以看验证码了",
+  "version": "1.1.9",
+  "notes": "增加了不完全版的家庭共享；\n增加了一键学习版的功能，可以免STEAM游玩，有些游戏不行可自行测试；\n了解新功能可以看设置页面的重看教程；\n提醒：网盘积分任务不用在线解压，直接下载下来就可以看验证码了",
   "lite": {
-    "primary": "https://github.com/court7294/atomicsteam-resources/releases/download/v1.1.8/26f021ef9ffd61397f9126dee25b71af5485ca130b18c7761a3d04b01b6ba104-AtomicSteam-1.1.8-lite.zip",
-    "fallback": "https://files.291018.xyz/releases/1.1.8/AtomicSteam-1.1.8-lite.zip",
-    "sha256": "26f021ef9ffd61397f9126dee25b71af5485ca130b18c7761a3d04b01b6ba104",
-    "bytes": 29194992
+    "primary": "https://github.com/court7294/atomicsteam-resources/releases/download/v1.1.9/d3db1ebbfc458a84866d8e84d8aa1aa44a9b484cb27c828e0ef9402d36b58846-AtomicSteam-1.1.9-lite.zip",
+    "fallback": "https://files.291018.xyz/releases/1.1.9/AtomicSteam-1.1.9-lite.zip",
+    "sha256": "d3db1ebbfc458a84866d8e84d8aa1aa44a9b484cb27c828e0ef9402d36b58846",
+    "bytes": 20370391
   }
 }
