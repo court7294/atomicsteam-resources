@@ -44,10 +44,10 @@
       "bytes": 544
     },
     "lua/3321460.lua": {
-      "primary": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/86205032299c68c960c5510b7b43f5b7018d3e14cfdc8a3c87bac80ddce7bfec/3321460.lua",
-      "fallback": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/86205032299c68c960c5510b7b43f5b7018d3e14cfdc8a3c87bac80ddce7bfec/3321460.lua",
-      "sha256": "86205032299c68c960c5510b7b43f5b7018d3e14cfdc8a3c87bac80ddce7bfec",
-      "bytes": 1456
+      "primary": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/308ebf583b86d53d232d01fd7e83dfefbd70b211ef7439e5ef49f4f10f11f8c2/3321460.lua",
+      "fallback": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/308ebf583b86d53d232d01fd7e83dfefbd70b211ef7439e5ef49f4f10f11f8c2/3321460.lua",
+      "sha256": "308ebf583b86d53d232d01fd7e83dfefbd70b211ef7439e5ef49f4f10f11f8c2",
+      "bytes": 1951
     },
     "lua/349040.lua": {
       "primary": "https://raw.githubusercontent.com/court7294/atomicsteam-resources/main/objects/d5f09542071f61ba8a61e222677a55251973bdd175a61e1ae64dbb84d0ec7ca7/349040.lua",
