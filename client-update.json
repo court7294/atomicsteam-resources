@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "1.2.0",
-  "notes": "正版账号页面重新上线，授权失败可以直接切号本地授权；\n优化了一键学习版的功能，可以免STEAM游玩；\n了解新功能可以看设置页面的重看教程；\n提醒：网盘积分任务不用在线解压，直接下载下来就可以看验证码了",
+  "version": "1.2.1",
+  "notes": "入库搜索增加\"正版授权\"按键，直接本地登陆正版账号进入游戏获得授权文件或者直接离线游玩；\n优化了一键学习版的功能，可以免STEAM游玩；\n了解新功能可以看设置页面的重看教程；\n提醒：网盘积分任务不用在线解压，直接下载下来就可以看验证码了",
   "lite": {
-    "primary": "https://github.com/court7294/atomicsteam-resources/releases/download/v1.2.0/202e6d4ab7848be0d21546f113b4a24f307a84d916e5d487ce78d0546b09d404-AtomicSteam-1.2.0-lite.zip",
-    "fallback": "https://files.291018.xyz/releases/1.2.0/AtomicSteam-1.2.0-lite.zip",
-    "sha256": "202e6d4ab7848be0d21546f113b4a24f307a84d916e5d487ce78d0546b09d404",
-    "bytes": 20282037
+    "primary": "https://github.com/court7294/atomicsteam-resources/releases/download/v1.2.1/f6342b809c21cd37ee8565fe6732b042bdbbcfe033fb90313dd731e260048ec7-AtomicSteam-1.2.1-lite.zip",
+    "fallback": "https://files.291018.xyz/releases/1.2.1/AtomicSteam-1.2.1-lite.zip",
+    "sha256": "f6342b809c21cd37ee8565fe6732b042bdbbcfe033fb90313dd731e260048ec7",
+    "bytes": 20383542
   }
 }
